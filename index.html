@@ -23,6 +23,9 @@
     </div>
   </div>
 
-  <script type="module" src="main.js"></script>
+  <!-- 先加载 Three.js UMD，再加载主逻辑 -->
+  <script src="https://registry.npmmirror.com/three/0.128.0/files/build/three.min.js"></script>
+  <script src="https://registry.npmmirror.com/three/0.128.0/files/examples/js/controls/OrbitControls.js"></script>
+  <script src="main.js"></script>
 </body>
 </html>
